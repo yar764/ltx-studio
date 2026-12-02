@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the yar's core: a chip with gold pins and a lowercase y, drawn inside the adaptive-icon safe zone -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <group
+        android:pivotX="256"
+        android:pivotY="256"
+        android:scaleX="0.62"
+        android:scaleY="0.62">
+        <path
+            android:pathData="M196,150v-46M256,150v-62M316,150v-46M196,362v46M256,362v62M316,362v46M150,196h-46M150,256h-62M150,316h-46M362,196h46M362,256h62M362,316h46"
+            android:strokeWidth="12"
+            android:strokeColor="#FFCF6A"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M176,150h160a26,26 0,0 1,26 26v160a26,26 0,0 1,-26 26h-160a26,26 0,0 1,-26 -26v-160a26,26 0,0 1,26 -26z"
+            android:fillColor="#1A1712"
+            android:strokeWidth="6"
+            android:strokeColor="#5A4026" />
+        <path
+            android:pathData="M196,182h120a14,14 0,0 1,14 14v120a14,14 0,0 1,-14 14h-120a14,14 0,0 1,-14 -14v-120a14,14 0,0 1,14 -14z"
+            android:fillColor="#0B0905"
+            android:strokeWidth="4"
+            android:strokeColor="#7A5A30" />
+        <path
+            android:pathData="M256,256m-60,0a60,60 0,1 1,120 0a60,60 0,1 1,-120 0"
+            android:fillColor="#33FFCF6A" />
+        <path
+            android:pathData="M222,212L256,264M290,212L244,314Q238,326 222,324"
+            android:strokeWidth="20"
+            android:strokeColor="#FFF8E0"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>
