@@ -5,6 +5,9 @@ on:
     branches: [yars-launcher]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   apk:
     runs-on: ubuntu-latest
@@ -41,3 +44,16 @@ jobs:
         with:
           name: yars-launcher
           path: yars-launcher-*.apk
+
+      - name: Publish (release + apk branch)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "yars-${{ github.run_number }}" yars-launcher-*.apk --target "${{ github.sha }}" --title "yar's launcher ${{ github.run_number }}" --notes "Install the APK on your phone." --latest=false
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git checkout -q --orphan yars-apk
+          git rm -rfq --cached .
+          git add -f yars-launcher-*.apk
+          git commit -qm "APK ${{ github.run_number }}"
+          git push -qf origin yars-apk
